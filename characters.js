@@ -545,112 +545,212 @@ const CHARACTERS = [
     "work": "프로젝트 세카이",
     "name": "하츠네 미쿠",
     "type": "게임",
-    "wiki": "https://namu.wiki/w/하츠네%20미쿠",
-    "image": ""
+    "wiki": "https://namu.wiki/w/하츠네 미쿠(프로젝트 세카이 컬러풀 스테이지! feat.하츠네 미쿠)",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZPojkq8Ua2I6UFeoSJd0kawzaINOVakWGrnVAdaJalSXY9-Ml-QACU5tK_vfahay3ILVdomRq7CeY54bRMKR1qUcl5ukx1vCq5WNuYMhi9Gr4mOepex9-rXUdrFd8goeP_PgTjsKCHt9t8AEBqtcYLo.webp"
   },
   {
     "work": "프로젝트 세카이",
     "name": "아즈사와 코하네",
     "type": "게임",
     "wiki": "https://namu.wiki/w/아즈사와%20코하네",
-    "image": ""
+    "image": "https://image.zeta-ai.io/plot-cover-image/2e602921-449a-4743-a12d-545cdfac4344/70addd6b-3e80-4563-b3e3-32f6e9eab9f5.jpeg"
   },
   {
     "work": "프로젝트 세카이",
     "name": "시노노메 에나",
     "type": "게임",
     "wiki": "https://namu.wiki/w/시노노메%20에나",
-    "image": ""
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZF4ZjHR5Kx3MAjciLxewntsoaUsI9ntLpN_bCqoL8gEkekkc_agXXF8hAkIm3G41FrNjGDc45U3nTE0EBYsd_574ZvPBa_bGlq143CUK7aRKzhE7yssLntpZn9KUrtdeiCUWGH1NgKzcnU1DoEMqqfw.webp"
+  },
+ {
+    "work": "프로젝트 세카이",
+    "name": "아키야마 미즈키",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/아키야마 미즈키",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZNnvOtMmL_0wTbY9XJw7owKWvLQ5cmrZKDLEYou-t9SruNUSbe39kYMkfodIP6mR-e5Du5PBDObIbnScs1m8rwMMh9247FYdHgNsZuimXhiEX5TW-7_cy95I9fwkfJ1lSs248fqVwBL8MFhYdOCFPN8.webp"
+  },
+ {
+    "work": "프로젝트 세카이",
+    "name": "호시노 이치카",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/호시노 이치카",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZEfKXe8J2F27soRswVg5YTLUa78j0zgJgOf6bgasiKQJiLzB3gQ5o0SeM_J9O64k8pPNHsY2NA1sieS9W8-PUpbc9V_eqODUpeU9BHo126iI08wgM_aFKPdgzeUjllL3XVj3IQNWc-1Z5i9riBceNgc.webp"
+  },
+ {
+    "work": "프로젝트 세카이",
+    "name": "히노모리 시즈쿠",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/히노모리 시즈쿠",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZMNNOdPlHMctvo9TXLxuPuuRobn_Wz4GuX4hXOjUtZQNbR2rYjIpsazTdzm_k9P3egYmNEvUVLdoM7EK_L4QIRqIB3MHkI67mCyxaxl-9EJxR-num_71yQmoaBjI3CtEjGP56mSaMGNzZxMthvl1G1s.webp"
+  },
+ {
+    "work": "프로젝트 세카이",
+    "name": "하나사토 미노리",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/하나사토 미노리",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZDfLQQ2zm4gFuSOEj1F6b5UlMALuKPiYMUk7tx4HlnmTcEoUZe1P6DkY4NfWYYNL1o6-Fl_b3wJhclpLWRwJ1qlYghvpHR7prDlEAFVK74ClRpbFkuPKzBkc8VMHvtDk4J__ev697qBpSJQtZXWRGok.webp"
+  },
+  {
+    "work": "프로젝트 세카이",
+    "name": "아오야기 토우야",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/아오야기 토우야",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZKObeF2syESZweMSE3m9gz2H3ghB2X5bOfN0vNVD4n9TenYzqGKvcUms1bVqtdXVpb2-p2Bwdf2OomhHKoitb8P-AK-fSgXXYtLLSxKKxh-lpbpUkU0vqn5XjB4h03j6cl6qh_ndH5_bs5b1TqIcpqY.webp"
   },
   {
     "work": "프로젝트 세카이",
     "name": "카미시로 루이",
     "type": "게임",
     "wiki": "https://namu.wiki/w/카미시로%20루이",
-    "image": ""
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZOKfIRMwBrlwSSF6lerJbEFL1pDf8-q-araNAJYxqkEwc9KT_fP_Hqi1AYxLzBS96Am_lNRZZcaiAsHvGlR83ZuRLty7onO7lJ8z5z6abT16Ahr6ROxyEqujMmsb70EuE-M4bEPNeqiZ-xV0a0sPF1U.webp"
   },
   {
     "work": "뱅드림!",
     "name": "토야마 카스미",
     "type": "게임",
     "wiki": "https://namu.wiki/w/토야마%20카스미",
-    "image": ""
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZPSgOvL2mUQTLbuV6KWBG56beQdMVNhEBz8pmsK7NFErkEgVD2UQNP9cUEzWIyabO7rX4TomLLFMZ-ZkY_1JLfHk4WWRq7Znl9Zygqb5pn8FzdUvp3jpX39IUMQhwc6PJx46c47II2vifK_iyWsGRV4.webp"
   },
   {
     "work": "뱅드림!",
     "name": "미나토 유키나",
     "type": "게임",
     "wiki": "https://namu.wiki/w/미나토%20유키나",
-    "image": ""
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZFtEgGE8rAPwq7FmoFw0EwcOeIh_pR2AYGPIw0-yprgFHpvqdBTzz_EUFpwQHJ7wnaNgQvIQvPh62t89qJDrmJyrk4mcDvw-jcrahwsEpdGu-fLMB0gsRJpOZQRGgF4YmZ2l5-pOMjlMtjm1Hm2ENew.webp"
   },
   {
     "work": "뱅드림!",
     "name": "와카미야 이브",
     "type": "게임",
     "wiki": "https://namu.wiki/w/와카미야%20이브",
-    "image": ""
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZHqYafXETtYJc-0_Cb6TVZ1l1lbnDGuBpm4W50vGfVlh9S5qHYszD5nZPCprCq2ICpw3ctFuLQ4ADY4KrkaBhXC6OFQFHqnVCLql3gSvTLyC2plJ9NIb7WoR4YtlEv_a2S0NuRi90Y3rtRxaOOtZT1E.webp"
   },
   {
     "work": "뱅드림!",
     "name": "치하야 아논",
     "type": "게임",
     "wiki": "https://namu.wiki/w/치하야%20아논",
-    "image": ""
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZK7tkBx6KfLbEw0jd9xc0bBkvYP8nmfYAjWMlmy_tTEb4X0HcXWT8G6EKEElEMX6x6tbfU1iqnkh1WxsW5NejqUF9i4B-vPdY71p1ZDzEkk-DA7gtfm2EVN_DhnvAsth15328l2Yy2iBZfV-qZSvAMM.webp"
   },
   {
     "work": "버츄얼 유튜버",
-    "name": "키즈나 아이",
+    "name": "허니츄러스",
     "type": "버튜버",
-    "wiki": "https://namu.wiki/w/키즈나%20아이",
-    "image": ""
+    "wiki": "https://namu.wiki/w/허니츄러스",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbUcVUMsqxjSWTcxp3rdiVOYhhy88QuGgygKRr2e50U3zJrzSiIfQaE8g&s=10"
   },
   {
     "work": "버츄얼 유튜버",
-    "name": "미라이 아카리",
+    "name": "아야 AyaUke",
     "type": "버튜버",
-    "wiki": "https://namu.wiki/w/미라이%20아카리",
-    "image": ""
+    "wiki": "https://namu.wiki/w/아야 AyaUke",
+    "image": "https://i.ytimg.com/vi/xTSEETPDkw8/maxresdefault.jpg"
   },
   {
     "work": "버츄얼 유튜버",
-    "name": "시라카미 후부키",
+    "name": "담유이(2026년 12월 31일 활동 종료)",
     "type": "버튜버",
-    "wiki": "https://namu.wiki/w/시라카미%20후부키",
-    "image": ""
+    "wiki": "https://namu.wiki/w/담유이",
+    "image": "https://video-phinf.pstatic.net/20261122_148/1795342257836JrcQG_JPEG/UC8G0otdGy_02.jpg?type=o853x480_blur_j"
   },
   {
     "work": "버츄얼 유튜버",
-    "name": "호쇼 마린",
+    "name": "디디디용",
     "type": "버튜버",
-    "wiki": "https://namu.wiki/w/호쇼%20마린",
-    "image": ""
+    "wiki": "https://namu.wiki/w/디디디용",
+    "image": "https://i.ytimg.com/vi/paIBS4bJlgE/maxresdefault.jpg"
   },
   {
     "work": "버츄얼 유튜버",
-    "name": "우사다 페코라",
+    "name": "오화요",
     "type": "버튜버",
-    "wiki": "https://namu.wiki/w/우사다%20페코라",
-    "image": ""
+    "wiki": "https://namu.wiki/w/오화요",
+    "image": "https://video-phinf.pstatic.net/20261121_14/1795191382695HcLHR_JPEG/3fN6LKczUf_01.jpg?type=o853x480_blur_j"
   },
   {
     "work": "버츄얼 유튜버",
-    "name": "가우르 구라",
+    "name": "포포포포",
     "type": "버튜버",
-    "wiki": "https://namu.wiki/w/가우르%20구라",
-    "image": ""
+    "wiki": "https://namu.wiki/w/포포포포",
+    "image": "https://i.namu.wiki/i/4rW6y71XcLwCqZfgsykeF1e8BSl4BRtOT3k1rfJLUIAO5jb9qNY6049n2KMT-CGwbA-itgBpSW4MnKazdl9Ybw.webp"
   },
   {
     "work": "버츄얼 유튜버",
-    "name": "모리 칼리오페",
+    "name": "비올레타 모네",
     "type": "버튜버",
-    "wiki": "https://namu.wiki/w/모리%20칼리오페",
-    "image": ""
+    "wiki": "https://namu.wiki/w/비올레타 모네",
+    "image": "https://i.namu.wiki/i/QuoN2EKmS8XHG4o8JEL4SgLtb1pUYzPv7fi3br_6sfC5jVcpGKUUvbGLpwgypN31Inof0XptJTLc3mLDHqqaEQ.webp"
   },
   {
     "work": "버츄얼 유튜버",
-    "name": "아마미야 코코로",
+    "name": "하시요",
     "type": "버튜버",
-    "wiki": "https://namu.wiki/w/아마미야%20코코로",
-    "image": ""
+    "wiki": "https://namu.wiki/w/하시요",
+    "image": "https://i.namu.wiki/i/EIRxD_1v0LlxQjUP0t_qDdRDmrPdQUWgoojwbiWYOJ4vyRY2nlZehqOcqycRw6eFzvCgWND3iLE4Tbo5bfw3sw.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "남궁혁",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/남궁혁",
+    "image": "https://yt3.googleusercontent.com/pH1xg0CTiaI2JvDL--6zl_5D6M-oZbhiPRp_DGQZWSqPOimg6yqHQeQcsJb5KQP0lz3ECqH6Ug=s900-c-k-c0x00ffffff-no-rj"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "류시호",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/류시호",
+    "image": "https://i.namu.wiki/i/5uR6Eg3SjjbDdL1cplhiXbeshK0NQZbDEHHFs5zcMsD1C_fOfOewV_8Zrpm1CHhwZ3eyIAJUJk1Rb6gtyrK2uA.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "아이네",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/아이네",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZHG1MCsYs1LKYfVGitvQm6XAKlRzU3-vegCRdfT5r75QEHe824h_29SHAwvd2IxnsTUzyV8f5Q9z642soMNDcmsjm9wh3eCQvRsELt3EFgudNXdeI8XLl9ggbVdLg1fO09Z9V8yvAjDISnkyq2B-kFA.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "징버거",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/징버거",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZJowBs_osFm5_1OVY2v4YzU9VvHcio3xoF-0lIZtVNKj5RdVL_vSZntsjr0Cc-eRmpNWPMVIGTlZjMI_uP4z3SrwewlfuPjEBTpLqWWHONQbzLxVXUNvRohlPTWr9fl6OohWnlT_DstzBEePkPdrDn8.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "릴파",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/릴파",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZCoj1dAt8s_kq4hzAu73VKCa2SnQsIErsUo0QXNKnouRodiRc867p9QCBi_MZu7eJEVk14p2NuSkabKYHq7PYucbxiUjSXoPg0osE2Y6bQXhKsw6aoOGjI3cLf9rb6862eBu26O5H8OEGGCfgPCH6ag.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "주르르",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/주르르",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZLH7Np433ExJKKbaUFcTxHX50TFitRpqz_dkH4_f1RB_iWJE1npSHP4QVR63ATscZVWYbVpZgzkkKQ71GruH0DMYow1T6fUUr2ue4-jPSl4I7r5WYrRabyph-Gnb8M_HrtXUqQbOzv_kTOITSTB_W1Q.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "고세구",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/고세구",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZPgF5eZD001xckYaUI5jHxxeouhNbg9UfWl7bkgNB_lj_Mm-X4XCv2KkkQII8JfRtsymqS5yf_fAAF9RxJ5Nrlc1MFAZwX2FYIEKlXhiW3PQte3u0W1rijmCuo4oN8lTw9NXlSgyyuMhJhhdQ_PgCiw.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "비챤",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/비챤",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZDQ7gwd37ACShEatrFxhrCDScsD5jZf4VtHk3fyn4SHn9v0UJEaOMC5trJ1bJrbgcbPKTFuFUjjBzsGiNfbFkq_sITrNm_FrS3ZjlaOyKxtUO_EYI_qR6_0-8G8Y3OG9ZYywWILgu45d4xLO-sQNhQs.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "블레어 로즈",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/블레어 로즈",
+    "image": "https://i.ytimg.com/vi/7xpszxSHkFM/maxresdefault.jpg"
   }
+   
+    
 ];
