@@ -301,7 +301,7 @@ const CHARACTERS = [
     "name": "아니스",
     "type": "게임",
     "wiki": "https://namu.wiki/w/아니스(승리의 여신: 니케)",
-    "image": "https://i.namu.wiki/i/dogiOpEtBCMJ6Clb5YN5_ls_b543Kn2u8BwIdkntgSkeQR6w8O4Kflc5o_rm0WDOAzhv8yeKJpS9sHDeuVfZSg.webp"
+    "image": "https://cdn.gamemeca.com/trees/0001/774/430/gm693531_260423_nikke.webp"
   },
   {
     "work": "승리의 여신: 니케",
