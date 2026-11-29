@@ -7,70 +7,91 @@ const CHARACTERS = [
     "name": "페이몬",
     "type": "게임",
     "wiki": "https://namu.wiki/w/페이몬",
-    "image": ""
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZC44bpVompxuSKBFPyCHXduASCNZVQa8qxQeTng3l_1kUXLo2FRSUl7SfkeelhS8KGUzqD8uKQKg_orrFuBK7oHh5kNJMjcCelgk4nwRKGOhKJ4UW21kWBUeM8uKWGB2QlaorA1vpiCVy5oHAuF8oQ4.webp"
+  },
+  {
+    "work": "원신",
+    "name": "호두",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/호두(원신)",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZLv4wyNreO0F038SuRVKWMyW7pF5LBSZZy9gZAJRI1JgT46zxdlAAne9dY0F41ffHYkyqesZikwwy4qTG8hg1z1A1zJyreJqQGQCwel4GbwfqFfdGqzAg8m4f21y8C8EOCxcxLMe0zJOdQat3rKQ3hg.webp"
+  },
+  {
+    "work": "원신",
+    "name": "다이루크",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/다이루크",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZH0ktRPzgW1LqgF9M4kh5kKdAqBS5zx2otbFdsqlAv1elB5GmCMtv-vMaP1yUwIA_niITWtFNKX14MnL94nWCLJDjuly1Mc8WgZrnxKQfF6aOMyziTlfga6oB8DeRbYjyI7SwciMe44riHqKfJJYAq0.webp"
+  },
+  {
+    "work": "원신",
+    "name": "보댜니차",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/보댜니차",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZH0ktRPzgW1LqgF9M4kh5kKdAqBS5zx2otbFdsqlAv1elB5GmCMtv-vMaP1yUwIA_niITWtFNKX14MnL94nWCLJDjuly1Mc8WgZrnxKQfF6aOMyziTlfga6oB8DeRbYjyI7SwciMe44riHqKfJJYAq0.webp"
   },
   {
     "work": "원신",
     "name": "여행자",
     "type": "게임",
-    "wiki": "https://namu.wiki/w/여행자",
-    "image": ""
+    "wiki": "https://namu.wiki/w/여행자(원신)",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZAy5yDL1th0XS_Y27FNuwfLFRTGr2iRcoCtKu20iEuk95nqxUv-2Xwv_0TYeSD50la7YQ7PDSpbBH9Rry_ye0Qt7SDh55qBFciSqVmaO2hYEZUcxaoAsY1mC-qqvb24JRJ9UXA4z8QcDmXqxyQn9mh0.webp"
   },
   {
     "work": "원신",
     "name": "벤티",
     "type": "게임",
-    "wiki": "https://namu.wiki/w/벤티",
-    "image": ""
+    "wiki": "https://namu.wiki/w/벤티(원신)",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZD0MkrYSazfDYOhe2VJ5gQ85wVnqiBCkcidJS4i0Uk46-HkYLfHUnmIZNTSciarwgQdsq7GctEL8yFzaUmi2IC6XP-kiKo9j1c2NKNd7CCR-TvHs7u9Fw_nwNIS_lhZlYOsT57moeFewcVTiimZtPDw.webp"
   },
   {
     "work": "원신",
     "name": "종려",
     "type": "게임",
     "wiki": "https://namu.wiki/w/종려",
-    "image": ""
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZCrBdFJYocTwHWhN1HdX3AVcWNsonSbcDfqPuwYJHyKUyuYrFqklEMymYBc2GKIGwEvtEorJaSx8BnKDk7L1zRKew-9InZ6QgfC7p4GOz5ROmeyWvFaKmPz6VfMKWAZwaiHAiw4ybebmp4hwNmVJEvI.webp"
   },
   {
     "work": "원신",
     "name": "라이덴 쇼군",
     "type": "게임",
-    "wiki": "https://namu.wiki/w/라이덴%20쇼군",
-    "image": ""
+    "wiki": "https://namu.wiki/w/라이덴 쇼군",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZNmHA2HSdb1Vd7KJGEKcipKcvqQoAtWnX-Jvebe8JoFKwLSj8WiNI-BEgB1snYA8y7XJ_sAJRW8KI0-kNZl6MzJ7ESTFf_jA5LCvgfIf45mAYJiDaVT_X6zNXFwo5ipwC_2Lr5Yj43aKs1KiVJwbivw.webp"
   },
   {
     "work": "원신",
     "name": "나히다",
     "type": "게임",
     "wiki": "https://namu.wiki/w/나히다",
-    "image": ""
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZFsldE0kx9mvLMFBSA2CENbEA-ZdDNiZV7GeCTVy7EycvaD77m66HCHMtBBFit_Q-uZEfneYyyE8i-6aHh9elbQWkf70cr9E9xlLFlTwFlxhasQjuAf3X3Sr0bL_f3wQKxLpO2V-OiQv0H4bXyX5-YA.webp"
   },
   {
     "work": "원신",
     "name": "푸리나",
     "type": "게임",
     "wiki": "https://namu.wiki/w/푸리나",
-    "image": ""
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZOx4NyQCDDSnNpQ1mwSl-Q1wGuiQXhpU42aH8ViOKUf-7lhCwuWkvuE97yqKbQe0H5ZJc4j1PDDr4LZrCWxF3LAqF_OHXVkh7LG04lDE5sjGdgiWpI_MHV9dp7pfYO9xWv0y7AebIuh-Ham9PC5Vank.webp"
   },
   {
     "work": "원신",
     "name": "느비예트",
     "type": "게임",
     "wiki": "https://namu.wiki/w/느비예트",
-    "image": ""
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZCiKyhxJTq57L9NzGiD3-EMvISCtaRFpUVKGx6KZfBcPi9AiVH6FTpZqGiidVZYJxdJ98DGUFb2ENJosRGcqJYfd2PMta7clwR4fqq9toAZ9mUnYdQfx6bYiG-9VrcPTylibag0oDRlYCDIO_7Cv-H4.webp"
   },
   {
     "work": "원신",
     "name": "아를레키노",
     "type": "게임",
     "wiki": "https://namu.wiki/w/아를레키노",
-    "image": ""
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZP3-tgTQIQ3hvMjU99E9wPrzR2S0fB820beGJ-oxkBD9ZROIAUr2x-u-2x3KJjV2s1i_D8ZHlH2DUOENVI2P7jRpmSj_qK4Ula1i_w-qJ0FaSLC5u0ilEXoMfYqjzYiDb00yVQq5vlBKTOAfsfn6HyE.webp"
   },
   {
     "work": "원신",
     "name": "방랑자",
     "type": "게임",
     "wiki": "https://namu.wiki/w/방랑자",
-    "image": ""
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZNT6TlFYvD-pzu4AgnHC2dsZIzzJJPvnebDDeFfs6SQF5oej8DMWzyfFaTvwd6-FG4TlaEnuX2YCBac1vTE-qCP_HWKVt4OiKC1DlPCk5XGYlUXCQ-W-RkCTJlM3lHNpRZs-6_AKzDizZMcbKEHOLtk.webp"
   },
   {
     "work": "붕괴: 스타레일",
@@ -233,35 +254,7 @@ const CHARACTERS = [
     "wiki": "https://namu.wiki/w/카멜리아",
     "image": ""
   },
-  {
-    "work": "소녀전선",
-    "name": "UMP45",
-    "type": "게임",
-    "wiki": "https://namu.wiki/w/UMP45",
-    "image": ""
-  },
-  {
-    "work": "소녀전선",
-    "name": "HK416",
-    "type": "게임",
-    "wiki": "https://namu.wiki/w/HK416",
-    "image": ""
-  },
-  {
-    "work": "소녀전선",
-    "name": "M4A1",
-    "type": "게임",
-    "wiki": "https://namu.wiki/w/M4A1",
-    "image": ""
-  },
-  {
-    "work": "소녀전선",
-    "name": "WA2000",
-    "type": "게임",
-    "wiki": "https://namu.wiki/w/WA2000",
-    "image": ""
-  },
-  {
+   {
     "work": "앙상블 스타즈!!",
     "name": "아마기 린네",
     "type": "게임",
