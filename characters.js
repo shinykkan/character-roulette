@@ -315,7 +315,7 @@ const CHARACTERS = [
     "name": "신데렐라",
     "type": "게임",
     "wiki": "https://namu.wiki/w/신데렐라(승리의 여신: 니케)",
-    "image": "https://static.inven.co.kr/column/2026/07/02/news/i1667852836.jpg"
+    "image": "https://i.namu.wiki/i/Yq1KSvPXxJKwQkGSe7jRPiMPGGbRnoEeSGz-evUzUGoCuz6-o_srm1lhme1LIu3Fn3EEoYXBBEtTjWgLMTQC-g.webp"
   },
   {
     "work": "승리의 여신: 니케",
