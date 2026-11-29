@@ -46,7 +46,7 @@ const CHARACTERS = [
   },
   {
     "work": "원신",
-    "name": "시틀라",
+    "name": "시틀라리",
     "type": "게임",
     "wiki": "https://namu.wiki/w/시틀라리",
     "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZN06SLIByqgOij_W4lkJp-3t8J_IjJEvA6yyt0TAnIseLRJeblTmAoABieOmHvxFBdIHYjL2sFvre3XGowgvElJF9sQKLZu608szVhlNCwbiLyYV_lXqZXQSwi98HM5S9u52f1HQlYIiQ8vTeVzYCqI.webp"
@@ -70,7 +70,7 @@ const CHARACTERS = [
     "name": "네페르",
     "type": "게임",
     "wiki": "https://namu.wiki/w/네페르(원신)",
-    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZC44bpVompxuSKBFPyCHXduASCNZVQa8qxQeTng3l_1kUXLo2FRSUl7SfkeelhS8KGUzqD8uKQKg_orrFuBK7oHh5kNJMjcCelgk4nwRKGOhKJ4UW21kWBUeM8uKWGB2QlaorA1vpiCVy5oHAuF8oQ4.webp"
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZBPApWUPbZs-nHoMSHWukJnHG0jCTL5l-D7vXJNK5LQrbemHCkuNco6v_T-TXJLErvf3x_O3n7mUHEcTdn0wJ6SdPPkstzGIyB6y0X2DO6JgfSJrxFDASg6gf91Or5jTQN4OgsgJYriA4bzXyXwCwIM.webp"
   },
   {
     "work": "원신",
