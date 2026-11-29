@@ -18,9 +18,9 @@ const CHARACTERS = [
   },
   {
     "work": "원신",
-    "name": "스커",
+    "name": "스커크",
     "type": "게임",
-    "wiki": "https://namu.wiki/w/스커",
+    "wiki": "https://namu.wiki/w/스커크",
     "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZMSorfUG3JzNNfImciVobqyGC9PfL2ICnj_V0PT2RZyW-X-F3dSxJA_sgJxPL-sPP7graPlwRSxLEkRtTHisNsKtQPihy411XYRiCrNLXrEi6bL7_3GmFVIIupuRjavI_FJNfuMBG2wI6uvFZD2Jdos.webp"
   },
   {
