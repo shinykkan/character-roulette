@@ -63,7 +63,7 @@ const CHARACTERS = [
     "name": "마비카",
     "type": "게임",
     "wiki": "https://namu.wiki/w/마비카",
-    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZC44bpVompxuSKBFPyCHXduASCNZVQa8qxQeTng3l_1kUXLo2FRSUl7SfkeelhS8KGUzqD8uKQKg_orrFuBK7oHh5kNJMjcCelgk4nwRKGOhKJ4UW21kWBUeM8uKWGB2QlaorA1vpiCVy5oHAuF8oQ4.webp"
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZNd6kh_Gz31YIuOgPQWCE8u_ROLenzNk8uIqyLItbZBerRoYO3bXcWVJ54GR5qNtEAVhM40fi8Fs7GnPH_fJ2mM7DImkiTEROOZFf9KeN6Q6apa8rfT20YLUOg29ipIOFGveawjDDQeLF827r-CNRZw.webp"
   },
   {
     "work": "원신",
