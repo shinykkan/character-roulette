@@ -160,50 +160,78 @@ const CHARACTERS = [
     "work": "붕괴: 스타레일",
     "name": "개척자",
     "type": "게임",
-    "wiki": "https://namu.wiki/w/개척자",
-    "image": ""
+    "wiki": "https://namu.wiki/w/개척자(붕괴: 스타레일)/물리·파멸",
+    "image": "https://search.pstatic.net/sunny/?src=https%3A%2F%2F3.gall-img.com%2Ftdgall%2Ffiles%2Fattach%2Fimages%2F83261723%2F932%2F706%2F393%2F10da7606eb5c91c284deee77fa07c59e.jpg&type=sc960_832"
   },
   {
     "work": "붕괴: 스타레일",
     "name": "단항",
     "type": "게임",
     "wiki": "https://namu.wiki/w/단항",
-    "image": ""
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZNCUtB_kiUs1RsTcFebPnswkGqS4DMYzlUeOWxBA9oojGa9eIx8lHn5RyelwFshZ7DQDKhCyFW-7Lylae3ve8_gr4mSK0hqYPgBTNPn7j80DVWo3cuZrpLzUkVxH3gq82z4p3xwOL8sXRG6RyvZGJ6g.webp"
   },
   {
     "work": "붕괴: 스타레일",
     "name": "카프카",
     "type": "게임",
-    "wiki": "https://namu.wiki/w/카프카",
-    "image": ""
+    "wiki": "https://namu.wiki/w/카프카(붕괴: 스타레일)",
+    "image": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/02/14/23901508/cae009a58e86f4e730ae7efcccbedc21_5182610489232656162.png"
   },
   {
     "work": "붕괴: 스타레일",
     "name": "경류",
     "type": "게임",
     "wiki": "https://namu.wiki/w/경류",
-    "image": ""
+    "image": "https://i.namu.wiki/i/oK8a8GPwrhTtcSBOonlim0lLN_Ur_DZz1R9k71eYlUUjKmGsPgJgnaT2vX8Akh0CyentjfxIt9aar63dMPACkQ.webp"
+  },
+  {
+    "work": "붕괴: 스타레일",
+    "name": "비소",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/비소(붕괴: 스타레일)",
+    "image": "https://i.namu.wiki/i/hjB0iRim_ISErIQX9_r-NVTzunx1xisBpYdk5dDpcCDTrTC37dXOi2UEJhqUJB8karJ4fjsGL_adE8oxcFTqxQ.webp"
+  },
+  {
+    "work": "붕괴: 스타레일",
+    "name": "경원",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/경원(붕괴: 스타레일)",
+    "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/04/04/23901508/126d5bc9a14a2d89a8bc6d96411f1ef3_8888042058370647445.jpg?x-oss-process=image%2Fformat%2Cwebp"
+  },
+  {
+    "work": "붕괴: 스타레일",
+    "name": "어공",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/어공",
+    "image": "https://i.namu.wiki/i/jFEP3cXL49FGS0tRmBSRaZc4h-iq4plsVjT1rQAlGhC5LCXJsfagX0O5xTKob55nWT4wbHBykXaPfDa_cdGUVw.webp"
   },
   {
     "work": "붕괴: 스타레일",
     "name": "아케론",
     "type": "게임",
-    "wiki": "https://namu.wiki/w/아케론",
-    "image": ""
+    "wiki": "https://namu.wiki/w/아케론(붕괴: 스타레일)",
+    "image": "https://i.namu.wiki/i/Ta8wEZGwNMaJIPRa2y-gGeKao9Vwsdd2azCOdpnIdilPDiY1t2mv6px7FdNWAj-AEJmogio_nwog3hWASp1Zkg.webp"
   },
   {
     "work": "붕괴: 스타레일",
     "name": "반디",
     "type": "게임",
-    "wiki": "https://namu.wiki/w/반디",
-    "image": ""
+    "wiki": "https://namu.wiki/w/반디(붕괴: 스타레일)",
+    "image": "https://i.namu.wiki/i/eqbghKjqHnCnnOw7fiBbdyEhK_GNSifajC2KEN8-A_rhKosU_D1gQEt1TO-Eu16l7S4lHjzYKltuvC0zOAwRjQ.webp"
   },
   {
     "work": "붕괴: 스타레일",
-    "name": "카스토리스",
+    "name": "제이드",
     "type": "게임",
-    "wiki": "https://namu.wiki/w/카스토리스",
-    "image": ""
+    "wiki": "https://namu.wiki/w/제이드(붕괴: 스타레일)",
+    "image": "https://cdn.gameple.co.kr/news/photo/202407/210038_226863_2252.jpg"
+  },
+  {
+    "work": "붕괴: 스타레일",
+    "name": "더 헤르타",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/더 헤르타",
+    "image": "https://i.namu.wiki/i/1F9h6-LjhVidZAe5fjReVb1rBiTIfCIemaKu0GyXGtXo0WvW3b61M7ah-_3MGErD-6yYupQH_fJVEFPYy6RP6g.webp"
   },
   {
     "work": "붕괴3rd",
