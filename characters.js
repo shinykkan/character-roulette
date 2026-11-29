@@ -11,6 +11,69 @@ const CHARACTERS = [
   },
   {
     "work": "원신",
+    "name": "아나스타샤",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/아나스타샤(원신)",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZIZICC-9c7VaospL7HuopRZep1N95a4H4-EvYcp7VtlkKU2YibVCxH5BQh0y23IL4EyavT5B-RXMbOX75VcJvDit77xOBqFGkyJ_bybpDtN4HGTlXQsnTBTd3EOT6MKuugmuSswNk7cR2KV7cTIw3wY.webp"
+  },
+  {
+    "work": "원신",
+    "name": "스커",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/스커",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZMSorfUG3JzNNfImciVobqyGC9PfL2ICnj_V0PT2RZyW-X-F3dSxJA_sgJxPL-sPP7graPlwRSxLEkRtTHisNsKtQPihy411XYRiCrNLXrEi6bL7_3GmFVIIupuRjavI_FJNfuMBG2wI6uvFZD2Jdos.webp"
+  },
+  {
+    "work": "원신",
+    "name": "자백",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/자백(원신)",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZOI1CJlMunhAqJUu9dGp9vMSO6VCDmAG5DhR6TX9tqXk3qs59JqXc1k8Ii59sDaK8SL7FFvH8VB_6tagGNNuAPHx5vb5a19YBQvjt5U7kFmMRFmLb4HsbPWE3ThjQoPIqUimnIR7taZRhannU-sfy2A.webp"
+  },
+  {
+    "work": "원신",
+    "name": "로엔",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/로엔(원신)",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZLp635KbxadxZ6xc1JSseEBj-nGXbt_RBJy9X5BQl1EVPXnaQMOCZKqh2DbPsi9e7NpMqiAAELH9-9319OnO_fvB6R6xoeYk1xCGPFLYcLXsu0MAvQd7tfQHrRIPqywP0WfnZ-5LtkIFMiytcht1qHQ.webp"
+  },
+  {
+    "work": "원신",
+    "name": "산드로네",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/산드로",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZE2NKdN7HVlN6Vx2y62EEEv-abl1yFEiIqpnEVGrtMxytijCWe6p5I91Jr2Gh9G7xU59apiX0r7Rd7TaRoSU6aNtIYumNP3ji_J1xFsmYL9jkexXlsXMCVvHEAK4ojy7OT8RM5fk2uN6XrNl6PYY6ds.webp"
+  },
+  {
+    "work": "원신",
+    "name": "시틀라",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/시틀라리",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZN06SLIByqgOij_W4lkJp-3t8J_IjJEvA6yyt0TAnIseLRJeblTmAoABieOmHvxFBdIHYjL2sFvre3XGowgvElJF9sQKLZu608szVhlNCwbiLyYV_lXqZXQSwi98HM5S9u52f1HQlYIiQ8vTeVzYCqI.webp"
+  },
+  {
+    "work": "원신",
+    "name": "콜롬비나",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/콜롬비나",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZAOQoxfOumX0ptUhs0KxgxVVmSZYamo6IPgiPS7DxUfdDErXm0yVQXmtkRVSyr8L3mP58yvjvqzMj70MX-ahRew-naC4ITIFq_XWNFfAcCOoefoy2w7J8bNH5Lvsf9IdPiBSNPErgEY9oodOQ79CiOo.webp"
+  },
+  {
+    "work": "원신",
+    "name": "마비카",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/마비카",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZC44bpVompxuSKBFPyCHXduASCNZVQa8qxQeTng3l_1kUXLo2FRSUl7SfkeelhS8KGUzqD8uKQKg_orrFuBK7oHh5kNJMjcCelgk4nwRKGOhKJ4UW21kWBUeM8uKWGB2QlaorA1vpiCVy5oHAuF8oQ4.webp"
+  },
+  {
+    "work": "원신",
+    "name": "네페르",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/네페르(원신)",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZC44bpVompxuSKBFPyCHXduASCNZVQa8qxQeTng3l_1kUXLo2FRSUl7SfkeelhS8KGUzqD8uKQKg_orrFuBK7oHh5kNJMjcCelgk4nwRKGOhKJ4UW21kWBUeM8uKWGB2QlaorA1vpiCVy5oHAuF8oQ4.webp"
+  },
+  {
+    "work": "원신",
     "name": "호두",
     "type": "게임",
     "wiki": "https://namu.wiki/w/호두(원신)",
@@ -28,7 +91,7 @@ const CHARACTERS = [
     "name": "보댜니차",
     "type": "게임",
     "wiki": "https://namu.wiki/w/보댜니차",
-    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZH0ktRPzgW1LqgF9M4kh5kKdAqBS5zx2otbFdsqlAv1elB5GmCMtv-vMaP1yUwIA_niITWtFNKX14MnL94nWCLJDjuly1Mc8WgZrnxKQfF6aOMyziTlfga6oB8DeRbYjyI7SwciMe44riHqKfJJYAq0.webp"
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZAhqQAL2VXjo12MFtGVqnBkkwk2-KNfbflYyVtP__q1uH7njVOpgv9_Uc_ixKQmbtDFRTk6UmzTq9x0TrJbPqQj-43GMss78ga9P6gmoaHacn44KvGljMjwh6B5ugXUtL1hTTwHbomEIoFdwigWmU4s.webp"
   },
   {
     "work": "원신",
@@ -83,14 +146,14 @@ const CHARACTERS = [
     "work": "원신",
     "name": "아를레키노",
     "type": "게임",
-    "wiki": "https://namu.wiki/w/아를레키노",
+    "wiki": "https://namu.wiki/w/아를레키노(원신)",
     "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZP3-tgTQIQ3hvMjU99E9wPrzR2S0fB820beGJ-oxkBD9ZROIAUr2x-u-2x3KJjV2s1i_D8ZHlH2DUOENVI2P7jRpmSj_qK4Ula1i_w-qJ0FaSLC5u0ilEXoMfYqjzYiDb00yVQq5vlBKTOAfsfn6HyE.webp"
   },
   {
     "work": "원신",
     "name": "방랑자",
     "type": "게임",
-    "wiki": "https://namu.wiki/w/방랑자",
+    "wiki": "https://namu.wiki/w/방랑자(원신)",
     "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZNT6TlFYvD-pzu4AgnHC2dsZIzzJJPvnebDDeFfs6SQF5oej8DMWzyfFaTvwd6-FG4TlaEnuX2YCBac1vTE-qCP_HWKVt4OiKC1DlPCk5XGYlUXCQ-W-RkCTJlM3lHNpRZs-6_AKzDizZMcbKEHOLtk.webp"
   },
   {
