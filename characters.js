@@ -238,154 +238,308 @@ const CHARACTERS = [
     "name": "키아나 카스라나",
     "type": "게임",
     "wiki": "https://namu.wiki/w/키아나%20카스라나",
-    "image": ""
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZA9ddWdu5nOc8ANNGCDOomiSRXXPpiyzHRIee-re4oGSnmsGSzjKzOmXkLBV0y7DbQlQ9Q0-f-p8W2lqrjIk6o2gZ3XViXmlyKAgEUG8VAecOcByPwjSRyFqgrIO_60F368B2lUSelyYKFJYMAKrmrM.webp"
   },
   {
     "work": "붕괴3rd",
     "name": "라이덴 메이",
     "type": "게임",
     "wiki": "https://namu.wiki/w/라이덴%20메이",
-    "image": ""
+    "image": "https://i.namu.wiki/i/CopupHNUB_Hd7sCQICBt6c0QcLGqwIqnaERhxekgoZgLi8zCmrffeM4NLSs2gJbJcN3O0FPKl9Fs9Xfvj5QckA.webp"
   },
   {
     "work": "붕괴3rd",
     "name": "브로냐 자이칙",
     "type": "게임",
     "wiki": "https://namu.wiki/w/브로냐%20자이칙",
-    "image": ""
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZM2aC6XZRBphIx13W2yT_YZQYsH-RR--tYON6HaH5_tshtqnc6GdglzejNgJCykFT-a9oTUyujP1FCsncZvy4QRxUNcqB-pbFNVCEnpWre712r83o9k27iFiOeKNTkOsPFuE-uUeqKV8O1dzkiUKGgk.webp"
   },
   {
     "work": "붕괴3rd",
     "name": "엘리시아",
     "type": "게임",
-    "wiki": "https://namu.wiki/w/엘리시아",
-    "image": ""
+    "wiki": "https://namu.wiki/w/엘리시아(붕괴3rd)",
+    "image": "https://i.namu.wiki/i/jCjBv3L3ayWKtUsZ0bWC3Fq-RSg7nwYaWsLP4tXhyq4mDgDmv3geVrM-V1Km3BRBbCz9NtDYI0LJ5ZlNw1TfPA.webp"
   },
   {
     "work": "젠레스 존 제로",
-    "name": "미야비",
+    "name": "호시미 미야비",
     "type": "게임",
-    "wiki": "https://namu.wiki/w/미야비",
-    "image": ""
+    "wiki": "https://namu.wiki/w/호시미 미야비",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZPfbUBdB7V5KY17HmgxzskWBa_QvGreK4aef0DpAUgUZlTyNe_j4HUF28TMyHllM2kRJ50IXWV93ahljV7ZUAx0H9Gl__HYZB45Y81IgQ8mvACL4wHuQyJNL-RS75F3EP9_LZeVJpLUHyX5HJqTh2N4.webp"
   },
   {
     "work": "젠레스 존 제로",
     "name": "엘렌 조",
     "type": "게임",
     "wiki": "https://namu.wiki/w/엘렌%20조",
-    "image": ""
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZJ51zEBnYSBEQV9MAzUb3kxDtCFbX16Aa89LY_XGuyy1RM6Pya1OYAK4jloQCIVTCig_sG147b7EILwAfgybUhzxtTRuOvx1bOxfBFPvP2-GynQYmPQ0gkFr25FvvNr2YjtjmCkO9tBJehYTsTkVdFg.webp"
   },
   {
     "work": "젠레스 존 제로",
     "name": "니콜 데마라",
     "type": "게임",
     "wiki": "https://namu.wiki/w/니콜%20데마라",
-    "image": ""
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZOJvzxIRtDIxtYm8Y4hvW3loFmmxu7ri3DqHCMWr5Y6zpGoSwzDkEHBPoItKcvwXt2XT2ZzNpgDsnP7adYnoZu-sAIKojr1cIt3cKdA82qrjI4sXaxEbxUvdffSmArNwW3Tb1Vyb6S5z2OoY9rK-Ono.webp"
   },
   {
     "work": "젠레스 존 제로",
     "name": "주연",
     "type": "게임",
-    "wiki": "https://namu.wiki/w/주연",
-    "image": ""
+    "wiki": "https://namu.wiki/w/주연(젠레스 존 제로)",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZBethC2KEw5ILq4OrG1Y83yDS2IB_tQkq_mijn8EtzXc0-PFoK1_yXmZTMqztLNFKeTzNbNeyiizGR7b25m_3rLjEx0FAHtla7P3F6ZgUeIe_NU6ZRZxqDEXsRlNEG0oILGGOoFXl0AIFvfGI-PN4QU.webp"
   },
   {
     "work": "승리의 여신: 니케",
     "name": "라피",
     "type": "게임",
-    "wiki": "https://namu.wiki/w/라피",
-    "image": ""
+    "wiki": "https://namu.wiki/w/라피(승리의 여신: 니케)",
+    "image": "https://i.namu.wiki/i/vv5Gmb6eNU03l9JMK7Qt8Zg2aSb4KdLO_p6M8CKnfyLSinFAMmOwrNVEXvrdKVs5PuqeAwABe4hsb8YKEsbZqg.webp"
   },
   {
     "work": "승리의 여신: 니케",
     "name": "아니스",
     "type": "게임",
-    "wiki": "https://namu.wiki/w/아니스",
-    "image": ""
+    "wiki": "https://namu.wiki/w/아니스(승리의 여신: 니케)",
+    "image": "https://i.namu.wiki/i/dogiOpEtBCMJ6Clb5YN5_ls_b543Kn2u8BwIdkntgSkeQR6w8O4Kflc5o_rm0WDOAzhv8yeKJpS9sHDeuVfZSg.webp"
   },
   {
     "work": "승리의 여신: 니케",
     "name": "모더니아",
     "type": "게임",
     "wiki": "https://namu.wiki/w/모더니아",
-    "image": ""
+    "image": "https://i.namu.wiki/i/PxeJYXiKnrXAhay920S1xfc0gTyy58QwgQbMdCUlWy4L3APuxSsf9UAgo-zz-9wB8WwUrSWsfPggYvZQdRzzHw.webp"
+  },
+  {
+    "work": "승리의 여신: 니케",
+    "name": "신데렐라",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/신데렐라(승리의 여신: 니케)",
+    "image": "https://static.inven.co.kr/column/2026/07/02/news/i1667852836.jpg"
   },
   {
     "work": "승리의 여신: 니케",
     "name": "홍련",
     "type": "게임",
-    "wiki": "https://namu.wiki/w/홍련",
-    "image": ""
+    "wiki": "https://namu.wiki/w/홍련(승리의 여신: 니케)",
+    "image": "https://i.namu.wiki/i/9rABsqvy1BWPQeEsPQsQui5I7UIE3C0rXzXZ_tQYxNUGUwxe2b5CCCG95jx4jWM69lZb57sMCnPG5Ye2r-CVjA.webp"
   },
   {
     "work": "명조: 워더링 웨이브",
     "name": "방랑자",
     "type": "게임",
-    "wiki": "https://namu.wiki/w/방랑자",
-    "image": ""
+    "wiki": "https://namu.wiki/w/방랑자(명조: 워더링 웨이브)",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3mubeO85qJkWXvpqxZNqbxBLSMv9Wy-xRAmR6oSOi2wBjco20K9Hyu5dS&s=10"
   },
   {
     "work": "명조: 워더링 웨이브",
     "name": "금희",
     "type": "게임",
     "wiki": "https://namu.wiki/w/금희",
-    "image": ""
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZMFKTLIMx115fhAes7sRMpqhwZpwfAcsMAkcPxugzTzo8YMtUAL89FeFt7fzgZ9xzTiQz6xlhxa4SoRrhZgalAdC6cgDYppfL_Uj4Auqm1SIQRdn0yo2EPsLiU3CUH7gtsfJfCcl3yswoDKgEFXXmhk.webp"
   },
   {
     "work": "명조: 워더링 웨이브",
     "name": "음림",
     "type": "게임",
     "wiki": "https://namu.wiki/w/음림",
-    "image": ""
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZA4OsJ9UUdqXQFq6WWpLpXdRYj0lj8czdsOZd81rbTQnpdKMUSXXE2w-USsm83CvZeKpSnHqgYJtOaEgQuPyQwvO9CPfdc6puKH_LwpNDUOUXtxOV4s-w0WrhtADEiMfaEMTDcxGsr51nzmFlnvusmc.webp"
   },
   {
     "work": "명조: 워더링 웨이브",
     "name": "카멜리아",
     "type": "게임",
-    "wiki": "https://namu.wiki/w/카멜리아",
-    "image": ""
+    "wiki": "https://namu.wiki/w/카멜리아(명조: 워더링 웨이브)",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZOx5GatXHx5z8_D3qDMzsTnFxgijywbdBim50niHGN4NH0JUU2dQb1bz7-FRHK0rsdQMbmE78_3bSTgC4aVqyzNVzC6aDt2-IyAXVs2dAh-gZmL7mTM03Co7T_Zon38y2oPR-RVWcIwgv_UoWG9R6VY.webp"
   },
    {
     "work": "앙상블 스타즈!!",
     "name": "아마기 린네",
     "type": "게임",
     "wiki": "https://namu.wiki/w/아마기%20린네",
-    "image": ""
+    "image": "https://pbs.twimg.com/media/E1lBVKIVoAcXXls?format=webp&name=large"
   },
   {
     "work": "앙상블 스타즈!!",
     "name": "사쿠마 레이",
     "type": "게임",
-    "wiki": "https://namu.wiki/w/사쿠마%20레이",
-    "image": ""
+    "wiki": "https://namu.wiki/w/사쿠마 레이(앙상블 스타즈!)",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPP8tpXpgn5MwCTCik6RxqBrjMr32wsSoe21KIDKhZm8VLJ93V7kGe0MYs&s=10"
   },
   {
     "work": "앙상블 스타즈!!",
     "name": "스오우 츠카사",
     "type": "게임",
     "wiki": "https://namu.wiki/w/스오우%20츠카사",
-    "image": ""
+    "image": "https://image.zeta-ai.io/plot-cover-image/7ad9d0d1-eb68-4ef0-a517-4c76764def3c/b54d439e-cc5e-4ae9-92c7-fe315b8c5c91.png"
   },
   {
     "work": "앙상블 스타즈!!",
     "name": "모리사와 치아키",
     "type": "게임",
     "wiki": "https://namu.wiki/w/모리사와%20치아키",
-    "image": ""
+    "image": "https://i.pinimg.com/474x/76/55/f9/7655f9593e0f078e9e3242bf832f371d.jpg"
   },
   {
     "work": "앙상블 스타즈!!",
     "name": "니토 나즈나",
     "type": "게임",
     "wiki": "https://namu.wiki/w/니토%20나즈나",
-    "image": ""
+    "image": "https://i.pinimg.com/1200x/c2/f0/c4/c2f0c4b1c6191de3c58396584af73c19.jpg"
   },
   {
     "work": "앙상블 스타즈!!",
     "name": "키류 쿠로",
     "type": "게임",
     "wiki": "https://namu.wiki/w/키류%20쿠로",
-    "image": ""
+    "image": "https://pbs.twimg.com/media/FbJWxVmVsAIZ6PM?format=webp&name=large"
+  },
+  {
+    "work": "앙상블 스타즈!!",
+    "name": "칸자키 소마",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/칸자키 소마",
+    "image": "https://i.pinimg.com/736x/20/fd/14/20fd1422c55c193be6e7def71e4af4c9.jpg"
+  },
+  {
+    "work": "앙상블 스타즈!!",
+    "name": "하카제 카오루",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/하카제 카오루",
+    "image": "https://mblogthumb-phinf.pstatic.net/MjAxOTA1MDVfMjI5/MDAxNTU3MDQ3NTYyNDAw.sn3grKmeUxAiINIoU9vU9ilJS4gmkT6Ww1f1Ne72bscg.iXj1wm0auPmPm34EnuEqsn3qIBpUEL4YdlVkoEivDKIg.PNG.kje0606/%EC%B9%B4%EC%98%A4%EB%A3%A8_%EB%B8%8C%EB%9D%BC%EC%9D%B4%EB%8D%9C_%ED%9B%84.png?type=w800"
+  },
+  {
+    "work": "앙상블 스타즈!!",
+    "name": "오오가미 코가",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/오오가미 코가",
+    "image": "https://pbs.twimg.com/media/EXorF5nVcAIxFf-?format=jpg&name=large"
+  },
+  {
+    "work": "앙상블 스타즈!!",
+    "name": "오토가리 아도니스",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/오토가리 아도니스",
+    "image": "https://pbs.twimg.com/media/EghCDUHUMAIiyoj?format=webp&name=large"
+  },
+  {
+    "work": "앙상블 스타즈!!",
+    "name": "마시로 토모야",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/마시로 토모야",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4QmI7jHDk1Tf9VAnQ3ZjlPn3kaGSsetv1T91LaOooj7OgHmvuvZii5sA&s=10"
+  },
+  {
+    "work": "앙상블 스타즈!!",
+    "name": "텐마 미츠루",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/텐마 미츠루",
+    "image": "https://attachments.timetreeapp.com/public_event/3c5d/2026-05-19/1005253000-1779203696002.jpg"
+  },
+  {
+    "work": "앙상블 스타즈!!",
+    "name": "시노 하지메",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/시노 하지메",
+    "image": "https://i.pinimg.com/736x/f8/bd/ab/f8bdab8de3ddf5eee25cef70a2f81bfa.jpg"
+  },
+  {
+    "work": "앙상블 스타즈!!",
+    "name": "하스미 케이토",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/하스미 케이토",
+    "image": "https://i.pinimg.com/236x/3c/2b/e5/3c2be5682a0978f6d11ec79684dd9785.jpg"
+  },
+ {
+    "work": "앙상블 스타즈!!",
+    "name": "타키 이부키",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/타키 이부키",
+    "image": "https://pbs.twimg.com/media/GgXcFCdbMAADdCF?format=jpg&name=large"
+  },
+ {
+    "work": "앙상블 스타즈!!",
+    "name": "코지카 쥬이스",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/코지카 쥬이스",
+    "image": "https://image.zeta-ai.io/profile-image/cfa7a2f8-f799-4fde-be47-5ed1526289c1/554a2b9f-9bfe-43fd-9f73-70b221bae72c/5ca5d747-a577-4f7d-bce1-6f27515ee2ac.jpeg?w=256&q=75&f=webp"
+  },
+ {
+    "work": "앙상블 스타즈!!",
+    "name": "마도카 노조미",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/마도카 노조미",
+    "image": "https://pbs.twimg.com/media/HEQBu6XacAESTv3?format=jpg&name=large"
+  },
+ {
+    "work": "앙상블 스타즈!!",
+    "name": "쿠온 마슈",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/쿠온 마슈",
+    "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjVfNDkg/MDAxNzkwMzI3Njc2NzM2.M9iyiA0-LOTCkVwhmVmNmPVm1cXpDCaDW8kMW-VgU5Ig.owiLZKaEx4harenZ9BRXCmgHp-ah7WePGkkeUcT_8FIg.PNG/%EB%A7%88%EC%8A%88_%EC%B9%9C%EC%95%A0%EA%B8%B0%EA%B5%90_%ED%9B%84.png?type=w800"
+  },
+ {
+    "work": "앙상블 스타즈!!",
+    "name": "텐쇼인 에이치",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/텐쇼인 에이치",
+    "image": "https://pbs.twimg.com/media/El0UFCJVgAYDgBv?format=webp&name=large"
+  },
+ {
+    "work": "앙상블 스타즈!!",
+    "name": "아케호시 스바루",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/아케호시 스바루",
+    "image": "https://i.pinimg.com/736x/61/4a/6b/614a6b8dca95e015fc03f2f63d1a2bba.jpg"
+  },
+ {
+    "work": "앙상블 스타즈!!",
+    "name": "아마기 히이로",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/아마기 히이로",
+    "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjRfMTE2/MDAxNzc3MDA3MTE1NzQw.7GA6dDzkHfn8b0pZh5MeO_Rp2_Q-sBrzF4KIL9SK8YIg.W1ztDpGL6yFz5Z3vSWvnIKBlQk1fhxbTUJYRrvCRLlEg.JPEG/%EF%BC%8528ONLY_SHINE%EF%BC%8529_Hiiro_Amagi_CG2.jpg?type=w800"
+  },
+ {
+    "work": "앙상블 스타즈!!",
+    "name": "란 나기사",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/란 나기사",
+    "image": "https://mblogthumb-phinf.pstatic.net/MjAxOTA1MDJfMjkx/MDAxNTU2Nzg5NzQ0ODQ3.VvaapzXU-Ao8ctqoNBTry8wI5eSPPNqmQFTDPpEsf-Eg.CiUrfxFfgSEuLLFKZp9JUOGOi8Ghcw3H-Zy8R6XHIp4g.PNG.kje0606/%EB%82%98%EA%B8%B0%EC%82%AC_%EC%96%B4%ED%85%80_%ED%9B%84.png?type=w800"
+  },
+ {
+    "work": "앙상블 스타즈!!",
+    "name": "이츠키 슈",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/이츠키 슈",
+    "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDRfMjQ5/MDAxNzgzMTMzNzk4MDU3.Zwkr5RW0BzsK1b6H1mhHBBavMp8z-O1Tv-opo2gn2Agg.SAVziyB4c06-13OvCPlp5sbaAC5ZipiC7W9_sy3fhAIg.JPEG/%EF%BC%8528Noir_Couture%EF%BC%8529_Shu_Itsuki_CG2.jpg?type=w800"
+  },
+ {
+    "work": "앙상블 스타즈!!",
+    "name": "카게히라 미카",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/카게히라 미카",
+    "image": "https://pbs.twimg.com/media/FkzbVG7acAENAgF?format=jpg&name=large"
+  },
+ {
+    "work": "앙상블 스타즈!!",
+    "name": "아오이 히나타",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/아오이 히나타",
+    "image": "https://pbs.twimg.com/media/HCiv4f3awAITw1n?format=webp&name=large"
+  },
+ {
+    "work": "앙상블 스타즈!!",
+    "name": "사카사키 나츠메",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/사카사키 나츠메",
+    "image": "https://mblogthumb-phinf.pstatic.net/MjAyNjA2MjRfOTgg/MDAxNzgyMjY0NjA5NzA4.KoAkXnK4qow2ov6lHcCq27PVf9nps86gGezBqmi8e4cg.r_89tU0y-509Z1zXqUDoqLR_Ls1V2Unyzf4_2-RA7DQg.JPEG/%EF%BC%8528Summer_Spent_Together%EF%BC%8529_Natsume_Sakasaki_CG2.jpg?type=w800"
+  },
+ {
+    "work": "앙상블 스타즈!!",
+    "name": "츠즈라 치토세",
+    "type": "게임",
+    "wiki": "https://namu.wiki/w/츠즈라 치토세",
+    "image": "https://pbs.twimg.com/media/HEQBvcUbkAAfd8V?format=jpg&name=large"
   },
   {
     "work": "프로젝트 세카이",
