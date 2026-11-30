@@ -746,6 +746,118 @@ const CHARACTERS = [
   },
   {
     "work": "버츄얼 유튜버",
+    "name": "늦잠",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/늦잠(인터넷 방송인)",
+    "image": "https://i.namu.wiki/i/PGY_chPVo8MGs3JoN6MuGYVQKEubWdO4yrPcGsXKriqwJgE4SbXCaGIKZHnw73upArJTPYIm8MExuVv1S54-Ld9r4V1cbx-IE8pIG7U8cS5k0UPFHpDOwOitvNKVOIDXLP0hNW8oIelc3NUDxcCcXmagfxN9jmQn1XzDw6k0i3A.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "연이",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/연(인터넷 방송인)",
+    "image": "https://i.namu.wiki/i/PGY_chPVo8MGs3JoN6MuGWPcW1kenE-wAh_Dmnw5rCj4SYEWvDXBPFWKKMwSuyi-Fvh3RpJQQOlVRXfnx6jg4lrxcro-J8XuIeglRy8xDZxbkqUHYx31T711y0I20iLn00jKcvCkncLo0B-sfxE8CeKzPjjiBxTDXIuNAeP_rfY.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "감제이",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/감제이",
+    "image": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDAyMjNfMTE1%2FMDAxNzA4NjQ3ODM3NDk2.PZBG3ILCibwwoEARCe5FIvjqxlMu6A1QIQKZSiREGEYg.BpSDmn4UN-zqAOBELYhm9pSA78j1TBykz-am9xsoRK0g.PNG%2Fimage.png&type=sc960_832"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "루이쨘",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/루이쨘",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZDQ7gwd37ACShEatrFxhrCDScsD5jZf4VtHk3fyn4SHn9v0UJEaOMC5trJ1bJrbgcbPKTFuFUjjBzsGiNfbFkq_sITrNm_FrS3ZjlaOyKxtUO_EYI_qR6_0-8G8Y3OG9ZYywWILgu45d4xLO-sQNhQs.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "하루토",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/하루토(인터넷 방송인)",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZDQ7gwd37ACShEatrFxhrCDScsD5jZf4VtHk3fyn4SHn9v0UJEaOMC5trJ1bJrbgcbPKTFuFUjjBzsGiNfbFkq_sITrNm_FrS3ZjlaOyKxtUO_EYI_qR6_0-8G8Y3OG9ZYywWILgu45d4xLO-sQNhQs.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "아리사",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/아리사(인터넷 방송인)",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZDQ7gwd37ACShEatrFxhrCDScsD5jZf4VtHk3fyn4SHn9v0UJEaOMC5trJ1bJrbgcbPKTFuFUjjBzsGiNfbFkq_sITrNm_FrS3ZjlaOyKxtUO_EYI_qR6_0-8G8Y3OG9ZYywWILgu45d4xLO-sQNhQs.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "카린",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/카린(인터넷 방송인)",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZDQ7gwd37ACShEatrFxhrCDScsD5jZf4VtHk3fyn4SHn9v0UJEaOMC5trJ1bJrbgcbPKTFuFUjjBzsGiNfbFkq_sITrNm_FrS3ZjlaOyKxtUO_EYI_qR6_0-8G8Y3OG9ZYywWILgu45d4xLO-sQNhQs.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "에리스",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/에리스(인터넷 방송인)",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZDQ7gwd37ACShEatrFxhrCDScsD5jZf4VtHk3fyn4SHn9v0UJEaOMC5trJ1bJrbgcbPKTFuFUjjBzsGiNfbFkq_sITrNm_FrS3ZjlaOyKxtUO_EYI_qR6_0-8G8Y3OG9ZYywWILgu45d4xLO-sQNhQs.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "엘리",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/엘리(인터넷 방송인)",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZDQ7gwd37ACShEatrFxhrCDScsD5jZf4VtHk3fyn4SHn9v0UJEaOMC5trJ1bJrbgcbPKTFuFUjjBzsGiNfbFkq_sITrNm_FrS3ZjlaOyKxtUO_EYI_qR6_0-8G8Y3OG9ZYywWILgu45d4xLO-sQNhQs.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "비챤",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/비챤",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZDQ7gwd37ACShEatrFxhrCDScsD5jZf4VtHk3fyn4SHn9v0UJEaOMC5trJ1bJrbgcbPKTFuFUjjBzsGiNfbFkq_sITrNm_FrS3ZjlaOyKxtUO_EYI_qR6_0-8G8Y3OG9ZYywWILgu45d4xLO-sQNhQs.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "비챤",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/비챤",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZDQ7gwd37ACShEatrFxhrCDScsD5jZf4VtHk3fyn4SHn9v0UJEaOMC5trJ1bJrbgcbPKTFuFUjjBzsGiNfbFkq_sITrNm_FrS3ZjlaOyKxtUO_EYI_qR6_0-8G8Y3OG9ZYywWILgu45d4xLO-sQNhQs.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "비챤",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/비챤",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZDQ7gwd37ACShEatrFxhrCDScsD5jZf4VtHk3fyn4SHn9v0UJEaOMC5trJ1bJrbgcbPKTFuFUjjBzsGiNfbFkq_sITrNm_FrS3ZjlaOyKxtUO_EYI_qR6_0-8G8Y3OG9ZYywWILgu45d4xLO-sQNhQs.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "비챤",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/비챤",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZDQ7gwd37ACShEatrFxhrCDScsD5jZf4VtHk3fyn4SHn9v0UJEaOMC5trJ1bJrbgcbPKTFuFUjjBzsGiNfbFkq_sITrNm_FrS3ZjlaOyKxtUO_EYI_qR6_0-8G8Y3OG9ZYywWILgu45d4xLO-sQNhQs.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "비챤",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/비챤",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZDQ7gwd37ACShEatrFxhrCDScsD5jZf4VtHk3fyn4SHn9v0UJEaOMC5trJ1bJrbgcbPKTFuFUjjBzsGiNfbFkq_sITrNm_FrS3ZjlaOyKxtUO_EYI_qR6_0-8G8Y3OG9ZYywWILgu45d4xLO-sQNhQs.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "비챤",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/비챤",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZDQ7gwd37ACShEatrFxhrCDScsD5jZf4VtHk3fyn4SHn9v0UJEaOMC5trJ1bJrbgcbPKTFuFUjjBzsGiNfbFkq_sITrNm_FrS3ZjlaOyKxtUO_EYI_qR6_0-8G8Y3OG9ZYywWILgu45d4xLO-sQNhQs.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
+    "name": "비챤",
+    "type": "버튜버",
+    "wiki": "https://namu.wiki/w/비챤",
+    "image": "https://i.namu.wiki/i/jgHfQJ5SXyA_bPqVnQVrZDQ7gwd37ACShEatrFxhrCDScsD5jZf4VtHk3fyn4SHn9v0UJEaOMC5trJ1bJrbgcbPKTFuFUjjBzsGiNfbFkq_sITrNm_FrS3ZjlaOyKxtUO_EYI_qR6_0-8G8Y3OG9ZYywWILgu45d4xLO-sQNhQs.webp"
+  },
+  {
+    "work": "버츄얼 유튜버",
     "name": "블레어 로즈",
     "type": "버튜버",
     "wiki": "https://namu.wiki/w/블레어 로즈",
